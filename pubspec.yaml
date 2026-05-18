@@ -1,0 +1,23 @@
+name: swipearr
+description: A Tinder-style movie request app for Radarr home media servers.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.1
+  http: ^1.2.1
+  cached_network_image: ^3.4.1
+  flutter_card_swiper: ^7.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
